@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catur Marga LMS — Sistem Penilaian Holistik PAH</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      padding: 60px 40px;
+      text-align: center;
+      max-width: 600px;
+      width: 100%;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+      font-size: 2.5em;
+    }
+    .subtitle {
+      color: #666;
+      font-size: 1.1em;
+      margin-bottom: 40px;
+    }
+    .logo {
+      font-size: 4em;
+      margin-bottom: 20px;
+    }
+    .buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .btn {
+      flex: 1;
+      min-width: 200px;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-weight: 600;
+    }
+    .btn-dosen {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    .btn-dosen:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+    }
+    .btn-mahasiswa {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+    }
+    .btn-mahasiswa:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(245, 87, 108, 0.4);
+    }
+    .info {
+      background: #f0f4ff;
+      border-left: 4px solid #667eea;
+      padding: 20px;
+      text-align: left;
+      border-radius: 8px;
+      margin-top: 30px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .info strong {
+      color: #667eea;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🕉️</div>
+    <h1>Catur Marga LMS</h1>
+    <p class="subtitle">Sistem Penilaian Holistik Pendidikan Agama Hindu</p>
+    
+    <div class="buttons">
+      <a href="/dosen/kelola-pertemuan.html" class="btn btn-dosen">📚 Portal Dosen</a>
+      <a href="/mahasiswa/pertemuan.html" class="btn btn-mahasiswa">👨‍🎓 Portal Mahasiswa</a>
+    </div>
+
+    <div class="info">
+      <strong>ℹ️ Selamat Datang!</strong><br>
+      Sistem penilaian berbasis Catur Marga (Jnana, Bhakti, Karma, Raja) untuk PAH.
+      Pilih portal sesuai peran Anda untuk memulai.
+    </div>
+  </div>
+</body>
+</html>
